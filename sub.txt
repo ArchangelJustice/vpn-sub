@@ -1,4 +1,4 @@
-#profile-title: КустVPN
+#profile-title: КустVPN (ДЛЯ ТЕСТЕРОВ)
 #profile-desc: Админ подписка, бесконечный срок действия
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=1099511627776; expire=2541888000
